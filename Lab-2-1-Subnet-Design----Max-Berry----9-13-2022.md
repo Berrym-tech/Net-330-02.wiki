@@ -31,3 +31,4 @@ ip address 10.19.12.65 255.255.255.192
 
 # Description
 
+In this lab, we had to use our knowledge of packet tracer, computers, and switches to create a complex network with vlans on it. We had to configure the entire network by only using the CLI or the Terminal. This allowed us to gain a better understanding of how to set up a network in the real world.
